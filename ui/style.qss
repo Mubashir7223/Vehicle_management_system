@@ -1,0 +1,214 @@
+/*
+===========================================
+  FILE: ui/style.qss
+  THEME: Modern Professional White Dashboard
+  LOCATION: PythonProject2/ui/style.qss
+===========================================
+*/
+
+
+/* ─────────────────────────────────────────
+   MAIN WINDOW & GENERAL BACKGROUND
+───────────────────────────────────────── */
+
+QMainWindow, QDialog, QWidget {
+    background-color: #FFFFFF; /* Changed to White */
+    color: #1e293b;
+    font-family: "Segoe UI";
+    font-size: 20px;
+}
+
+
+/* ─────────────────────────────────────────
+   BUTTONS (Outlined Style)
+───────────────────────────────────────── */
+
+/* Default / Refresh / Edit — Indigo Outline */
+QPushButton {
+    background-color: #FFFFFF;
+    color: #4F46E5;
+    border: 2px solid #4F46E5;
+    border-radius: 8px;
+    padding: 12px 26px;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+QPushButton:hover {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #3730A3;
+    border-color: #3730A3;
+}
+
+/* Delete button — Red Outline */
+QPushButton#danger {
+    background-color: #FFFFFF;
+    color: #E11D48;
+    border: 2px solid #E11D48;
+}
+
+QPushButton#danger:hover {
+    background-color: #E11D48;
+    color: #FFFFFF;
+}
+
+QPushButton#danger:pressed {
+    background-color: #9F1239;
+    border-color: #9F1239;
+}
+
+/* Add button — Green Outline */
+QPushButton#success {
+    background-color: #FFFFFF;
+    color: #059669;
+    border: 2px solid #059669;
+}
+
+QPushButton#success:hover {
+    background-color: #059669;
+    color: #FFFFFF;
+}
+
+QPushButton#success:pressed {
+    background-color: #065F46;
+    border-color: #065F46;
+}
+
+
+/* ─────────────────────────────────────────
+   INPUT FIELDS
+───────────────────────────────────────── */
+
+QLineEdit,
+QComboBox,
+QDateEdit,
+QSpinBox {
+    background-color: #F8FAFC; /* Slightly off-white for contrast */
+    color: #1e293b;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 20px;
+}
+
+QLineEdit:focus,
+QComboBox:focus,
+QDateEdit:focus {
+    border: 2px solid #4F46E5;
+    background-color: #FFFFFF;
+}
+
+QLineEdit::placeholder {
+    color: #94A3B8;
+}
+
+QComboBox::drop-down {
+    border: none;
+    padding-right: 10px;
+}
+
+/* ─────────────────────────────────────────
+   TABLE
+───────────────────────────────────────── */
+
+QTableWidget {
+    background-color: #FFFFFF;
+    color: #1e293b;
+    gridline-color: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    font-size: 19px;
+    alternate-background-color: #F8FAFC;
+}
+
+QHeaderView::section {
+    background-color: #F1F5F9; /* Light grey header for white theme */
+    color: #475569;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid #E2E8F0;
+}
+
+QTableWidget::item {
+    padding: 12px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+QTableWidget::item:selected {
+    background-color: #EEF2FF;
+    color: #4F46E5;
+}
+
+
+/* ─────────────────────────────────────────
+   TABS
+───────────────────────────────────────── */
+
+QTabWidget::pane {
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+QTabBar::tab {
+    background-color: #F8FAFC;
+    color: #64748B;
+    padding: 14px 24px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin-right: 4px;
+    border: 1px solid #E2E8F0;
+    border-bottom: none;
+}
+
+QTabBar::tab:selected {
+    background-color: #FFFFFF;
+    color: #4F46E5;
+    font-weight: bold;
+    border-top: 3px solid #4F46E5;
+}
+
+
+/* ─────────────────────────────────────────
+   LABELS & CARDS
+───────────────────────────────────────── */
+
+QLabel#title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1E293B;
+}
+
+QFrame#card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    /* Adding a slight shadow effect if supported by your system */
+}
+
+
+/* ─────────────────────────────────────────
+   SCROLLBAR
+───────────────────────────────────────── */
+
+QScrollBar:vertical {
+    background-color: #F1F5F9;
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #CBD5E1;
+    border-radius: 4px;
+    min-height: 40px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #94A3B8;
+}
